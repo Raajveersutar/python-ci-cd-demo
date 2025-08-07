@@ -75,6 +75,10 @@ Push Docker image to AWS ECR
 | SonarQube | Code quality & static analysis |
 | AWS ECR   | Docker image registry          |
 
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+.\venv\Scripts\Activate.ps1
+
+
 
 This project was created for learning and demonstrating a full CI/CD workflow with Python.
 Made with ❤️ by Raajveer Sutar
